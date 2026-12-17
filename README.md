@@ -5,7 +5,7 @@
     <img src="assets/freefall-logo-light.png" alt="Freefall" width="320">
   </picture>
 </h1>
-
+ 
 <p align="center">
   <a href="https://github.com/walidboulanouar/freefall/actions/workflows/ci.yml"><img src="https://github.com/walidboulanouar/freefall/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="License: MIT"></a>
